@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments and credentials
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Cache and local databases / indices
+feedback_cache.json
+index_store/
+evaluation_results/
+.ipynb_checkpoints/
+.pytest_cache/

@@ -1,0 +1,32 @@
+# Core
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+
+# Document Loading
+PyMuPDF
+beautifulsoup4
+python-docx
+lxml
+
+# Embeddings & Vector Store
+sentence-transformers
+faiss-cpu
+numpy
+
+# Sparse Retrieval
+rank-bm25
+
+# Cross-Encoder Re-ranking (optional — degrades gracefully if not installed)
+# FlagEmbedding>=1.2.10  # Skipped: zlib-state build fails on Python 3.14 (missing zlib headers)
+
+# LLM Providers
+openai
+google-genai
+
+# Utilities
+tiktoken
+jinja2
+aiofiles

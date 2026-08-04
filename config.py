@@ -17,7 +17,7 @@ class Settings(BaseSettings):
     llm_provider: Literal["openai", "gemini", "ollama"] = "gemini"
     openai_api_key: str = ""
     openai_model: str = "gpt-4o"
-    gemini_api_key: str = "AIzaSyArp9ou7yIAba5C0ljG4EzQwxpyHy3uKw8"
+    gemini_api_key: str = ""
     gemini_model: str = "gemini-2.5-flash"
     ollama_base_url: str = "http://localhost:11434"
     ollama_model: str = "llama3"
